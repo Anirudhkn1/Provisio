@@ -1,0 +1,18 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+dist/
+.vercel/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Old local-only server from before the project moved to Vercel (superseded by /api and vite.config.js)
+server.cjs
+Start_Provisio.bat
